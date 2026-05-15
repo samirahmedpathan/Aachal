@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Link } from "wouter";
 import { ArrowLeft, ArrowRight, Video, ImageIcon } from "lucide-react";
+import firstPhotoPath from "@assets/IMG_20260515_224817_189_1778865679746.jpg";
 
 export function Gallery() {
   const containerVariants = {
@@ -49,6 +50,24 @@ export function Gallery() {
               </div>
             </div>
           ))}
+        </motion.div>
+
+        <motion.div variants={itemVariants} className="flex flex-col items-center gap-4">
+          <h3 className="text-xl uppercase tracking-widest text-secondary font-bold glow-text">A Special Memory</h3>
+          <div className="relative group max-w-sm w-full">
+            <div className="absolute -inset-1 rounded-2xl bg-gradient-to-br from-primary via-accent to-secondary opacity-60 blur-md group-hover:opacity-90 transition-opacity duration-500"></div>
+            <div className="relative rounded-2xl overflow-hidden border border-primary/40 glow-box">
+              <img
+                src={firstPhotoPath}
+                alt="First photo"
+                className="w-full object-cover"
+                data-testid="img-first-photo"
+              />
+            </div>
+          </div>
+          <p className="text-center text-muted-foreground italic text-lg tracking-wide max-w-sm">
+            "This was the first picture I took of yours."
+          </p>
         </motion.div>
 
         <motion.div variants={itemVariants} className="w-full flex flex-col items-center gap-6">
