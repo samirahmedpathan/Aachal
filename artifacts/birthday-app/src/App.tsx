@@ -6,6 +6,7 @@ import NotFound from "@/pages/not-found";
 import { Home } from "@/pages/Home";
 import { Gallery } from "@/pages/Gallery";
 import { Message } from "@/pages/Message";
+import { MusicPlayer } from "@/components/MusicPlayer";
 
 const queryClient = new QueryClient();
 
@@ -26,6 +27,7 @@ function App() {
       <TooltipProvider>
         <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
           <Router />
+          <MusicPlayer />
         </WouterRouter>
         <Toaster />
       </TooltipProvider>
